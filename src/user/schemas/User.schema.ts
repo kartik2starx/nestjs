@@ -17,7 +17,7 @@ export class User {
   email:string
   @Prop({ type:mongoose.Schema.Types.ObjectId, ref: 'UserSettings' })
   settings?: UserSettings;
-  @Prop({unique:true,required:true})
+  @Prop({unique:true})
   refresh_token?:string
 }
 
